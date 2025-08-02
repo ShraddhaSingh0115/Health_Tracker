@@ -8,7 +8,7 @@
 - **HTML & CSS** – For the frontend interface and design
 - **PHP** – Backend logic and form handling
 - **MySQL** – Storing user and activity data
-- **JavaScript** (if applicable) – For timers and BMI calculator
+- **JavaScript** – For timers and BMI calculator
 
 ---
 
